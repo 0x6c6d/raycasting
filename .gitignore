@@ -1,0 +1,41 @@
+# Build output
+build/
+bin/
+*.o
+*.obj
+*.d
+*.a
+*.so
+*.dll
+*.exe
+
+# Main binary (built by Makefile at repo root)
+/raycaster
+
+# Debug / profiling
+*.dSYM/
+core
+core.*
+vgcore.*
+callgrind.out.*
+perf.data*
+gmon.out
+*.gcda
+*.gcno
+*.gcov
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+.clangd/
+.cache/
+compile_commands.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Screenshots / recordings generated while testing
+/screenshots/
